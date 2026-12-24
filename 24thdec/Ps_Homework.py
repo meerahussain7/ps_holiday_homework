@@ -14,6 +14,22 @@ else:
 
 
 
+n = int(input())
+
+a = n // 10
+b = n % 10
+
+m = a + b
+j = a * b
+
+if m + j == n:
+    print("Great")
+else:
+    print("no")
+
+
+
+
 
 iv=int(input())
 di=int(input())
